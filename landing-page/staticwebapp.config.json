@@ -1,40 +1,150 @@
 {
   "routes": [
-    { "route": "/patterns/centralized-hub", "rewrite": "/pattern1.html" },
-    { "route": "/patterns/decentralized-spoke", "rewrite": "/pattern2.html" },
-    { "route": "/patterns/hybrid-spoke", "rewrite": "/pattern3.html" },
-    { "route": "/patterns/ai-factory-mlops", "rewrite": "/pattern4.html" },
-    { "route": "/patterns/serverless-ai", "rewrite": "/pattern5.html" },
-    { "route": "/patterns/secure-private-ai", "rewrite": "/pattern6.html" },
-    { "route": "/patterns/data-lakehouse", "rewrite": "/pattern7.html" },
-    { "route": "/patterns/lift-shift-migration", "rewrite": "/pattern8.html" },
-    { "route": "/patterns/sql-migration", "rewrite": "/pattern9.html" },
-    { "route": "/patterns/greenfield-azure", "rewrite": "/pattern10.html" },
-    { "route": "/landing-zone", "rewrite": "/landing-zone.html" },
-    { "route": "/azure-backup", "rewrite": "/azure-backup.html" },
-    { "route": "/backup-explainer", "rewrite": "/AzureBackup_Explainer.html", "headers": { "Content-Security-Policy": "default-src 'self' blob: data:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://unpkg.com; style-src 'self' 'unsafe-inline' blob: https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: blob: https://fonts.gstatic.com; connect-src 'self' blob: data: https://unpkg.com; frame-src 'self' blob: data:; worker-src 'self' blob:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'" } },
-    { "route": "/azure-backup/live", "rewrite": "/azure-backup-demo-live.html" },
-    { "route": "/backup-pattern-a-demo", "rewrite": "/pattern-a-demo.html" },
-    { "route": "/backup-pattern-a-architecture", "rewrite": "/pattern-a-architecture.html" },
-    { "route": "/backup-pattern-b-demo", "rewrite": "/pattern-b-demo.html" },
-    { "route": "/backup-pattern-b-architecture", "rewrite": "/pattern-b-architecture.html" },
-    { "route": "/backup-pattern-c-demo", "rewrite": "/pattern-c-demo.html" },
-    { "route": "/backup-pattern-c-architecture", "rewrite": "/pattern-c-architecture.html" },
-    { "route": "/backup-pattern-d-demo", "rewrite": "/pattern-d-demo.html" },
-    { "route": "/backup-pattern-d-architecture", "rewrite": "/pattern-d-architecture.html" },
-    { "route": "/sdd", "rewrite": "/sdd.html" },
-    { "route": "/education", "rewrite": "/csi-education.html" },
-    { "route": "/modules", "rewrite": "/modules.html" },
-    { "route": "/module-specs", "rewrite": "/module-spec-guide.html" },
-    { "route": "/quiz", "rewrite": "/quiz.html" },
-    { "route": "/monitoring", "rewrite": "/monitoring.html" },
-    { "route": "/help", "rewrite": "/help.html" },
-    { "route": "/top3", "rewrite": "/top3.html" },
-    { "route": "/temporal", "rewrite": "/Temporal_pattern_June_2026.html" }
+    {
+      "route": "/patterns/centralized-hub",
+      "rewrite": "/pattern1.html"
+    },
+    {
+      "route": "/patterns/decentralized-spoke",
+      "rewrite": "/pattern2.html"
+    },
+    {
+      "route": "/patterns/hybrid-spoke",
+      "rewrite": "/pattern3.html"
+    },
+    {
+      "route": "/patterns/ai-factory-mlops",
+      "rewrite": "/pattern4.html"
+    },
+    {
+      "route": "/patterns/serverless-ai",
+      "rewrite": "/pattern5.html"
+    },
+    {
+      "route": "/patterns/secure-private-ai",
+      "rewrite": "/pattern6.html"
+    },
+    {
+      "route": "/patterns/data-lakehouse",
+      "rewrite": "/pattern7.html"
+    },
+    {
+      "route": "/patterns/lift-shift-migration",
+      "rewrite": "/pattern8.html"
+    },
+    {
+      "route": "/patterns/sql-migration",
+      "rewrite": "/pattern9.html"
+    },
+    {
+      "route": "/patterns/greenfield-azure",
+      "rewrite": "/pattern10.html"
+    },
+    {
+      "route": "/landing-zone",
+      "rewrite": "/landing-zone.html"
+    },
+    {
+      "route": "/azure-backup",
+      "rewrite": "/azure-backup.html"
+    },
+    {
+      "route": "/backup-explainer",
+      "rewrite": "/AzureBackup_Explainer.html",
+      "headers": {
+        "Content-Security-Policy": "default-src 'self' blob: data:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://unpkg.com; style-src 'self' 'unsafe-inline' blob: https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: blob: https://fonts.gstatic.com; connect-src 'self' blob: data: https://unpkg.com; frame-src 'self' blob: data:; worker-src 'self' blob:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'"
+      }
+    },
+    {
+      "route": "/azure-backup/live",
+      "rewrite": "/azure-backup-demo-live.html"
+    },
+    {
+      "route": "/backup-pattern-a-demo",
+      "rewrite": "/pattern-a-demo.html"
+    },
+    {
+      "route": "/backup-pattern-a-architecture",
+      "rewrite": "/pattern-a-architecture.html"
+    },
+    {
+      "route": "/backup-pattern-b-demo",
+      "rewrite": "/pattern-b-demo.html"
+    },
+    {
+      "route": "/backup-pattern-b-architecture",
+      "rewrite": "/pattern-b-architecture.html"
+    },
+    {
+      "route": "/backup-pattern-c-demo",
+      "rewrite": "/pattern-c-demo.html"
+    },
+    {
+      "route": "/backup-pattern-c-architecture",
+      "rewrite": "/pattern-c-architecture.html"
+    },
+    {
+      "route": "/backup-pattern-d-demo",
+      "rewrite": "/pattern-d-demo.html"
+    },
+    {
+      "route": "/backup-pattern-d-architecture",
+      "rewrite": "/pattern-d-architecture.html"
+    },
+    {
+      "route": "/sdd",
+      "rewrite": "/sdd.html"
+    },
+    {
+      "route": "/education",
+      "rewrite": "/csi-education.html"
+    },
+    {
+      "route": "/modules",
+      "rewrite": "/modules.html"
+    },
+    {
+      "route": "/module-specs",
+      "rewrite": "/module-spec-guide.html"
+    },
+    {
+      "route": "/quiz",
+      "rewrite": "/quiz.html"
+    },
+    {
+      "route": "/monitoring",
+      "rewrite": "/monitoring.html"
+    },
+    {
+      "route": "/help",
+      "rewrite": "/help.html"
+    },
+    {
+      "route": "/top3",
+      "rewrite": "/top3.html"
+    },
+    {
+      "route": "/temporal",
+      "rewrite": "/Temporal_pattern_June_2026.html"
+    },
+    {
+      "route": "/about",
+      "rewrite": "/about.html"
+    }
   ],
   "navigationFallback": {
     "rewrite": "/index.html",
-    "exclude": ["/img/*", "*.css", "*.js", "*.svg", "*.png", "*.jpg", "*.ico", "*.md", "*.kql"]
+    "exclude": [
+      "/img/*",
+      "*.css",
+      "*.js",
+      "*.svg",
+      "*.png",
+      "*.jpg",
+      "*.ico",
+      "*.md",
+      "*.kql"
+    ]
   },
   "globalHeaders": {
     "X-Content-Type-Options": "nosniff",
@@ -51,4 +161,3 @@
     ".kql": "text/plain; charset=utf-8"
   }
 }
-
