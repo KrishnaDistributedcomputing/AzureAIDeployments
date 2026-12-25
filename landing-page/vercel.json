@@ -1,91 +1,271 @@
 {
   "rewrites": [
-    { "source": "/patterns/centralized-hub", "destination": "/pattern1.html" },
-    { "source": "/patterns/decentralized-spoke", "destination": "/pattern2.html" },
-    { "source": "/patterns/hybrid-spoke", "destination": "/pattern3.html" },
-    { "source": "/patterns/ai-factory-mlops", "destination": "/pattern4.html" },
-    { "source": "/patterns/serverless-ai", "destination": "/pattern5.html" },
-    { "source": "/patterns/secure-private-ai", "destination": "/pattern6.html" },
-    { "source": "/patterns/data-lakehouse", "destination": "/pattern7.html" },
-    { "source": "/patterns/lift-shift-migration", "destination": "/pattern8.html" },
-    { "source": "/patterns/sql-migration", "destination": "/pattern9.html" },
-    { "source": "/patterns/greenfield-azure", "destination": "/pattern10.html" },
-    { "source": "/landing-zone", "destination": "/landing-zone.html" },
-      { "source": "/azure-backup", "destination": "/azure-backup.html" },
-      { "source": "/backup-explainer", "destination": "/AzureBackup_Explainer.html" },
-      { "source": "/azure-backup/live", "destination": "/azure-backup-demo-live.html" },
-      { "source": "/backup-pattern-a-demo", "destination": "/pattern-a-demo.html" },
-      { "source": "/backup-pattern-a-architecture", "destination": "/pattern-a-architecture.html" },
-      { "source": "/backup-pattern-b-demo", "destination": "/pattern-b-demo.html" },
-      { "source": "/backup-pattern-b-architecture", "destination": "/pattern-b-architecture.html" },
-      { "source": "/backup-pattern-c-demo", "destination": "/pattern-c-demo.html" },
-      { "source": "/backup-pattern-c-architecture", "destination": "/pattern-c-architecture.html" },
-      { "source": "/backup-pattern-d-demo", "destination": "/pattern-d-demo.html" },
-      { "source": "/backup-pattern-d-architecture", "destination": "/pattern-d-architecture.html" },
-    { "source": "/sdd", "destination": "/sdd.html" },
-    { "source": "/education", "destination": "/csi-education.html" },
-    { "source": "/modules", "destination": "/modules.html" },
-    { "source": "/module-specs", "destination": "/module-spec-guide.html" },
-    { "source": "/quiz", "destination": "/quiz.html" },
-    { "source": "/monitoring", "destination": "/monitoring.html" },
-    { "source": "/help", "destination": "/help.html" },
-    { "source": "/top3", "destination": "/top3.html" },
-    { "source": "/temporal", "destination": "/Temporal_pattern_June_2026.html" }
+    {
+      "source": "/patterns/centralized-hub",
+      "destination": "/pattern1.html"
+    },
+    {
+      "source": "/patterns/decentralized-spoke",
+      "destination": "/pattern2.html"
+    },
+    {
+      "source": "/patterns/hybrid-spoke",
+      "destination": "/pattern3.html"
+    },
+    {
+      "source": "/patterns/ai-factory-mlops",
+      "destination": "/pattern4.html"
+    },
+    {
+      "source": "/patterns/serverless-ai",
+      "destination": "/pattern5.html"
+    },
+    {
+      "source": "/patterns/secure-private-ai",
+      "destination": "/pattern6.html"
+    },
+    {
+      "source": "/patterns/data-lakehouse",
+      "destination": "/pattern7.html"
+    },
+    {
+      "source": "/patterns/lift-shift-migration",
+      "destination": "/pattern8.html"
+    },
+    {
+      "source": "/patterns/sql-migration",
+      "destination": "/pattern9.html"
+    },
+    {
+      "source": "/patterns/greenfield-azure",
+      "destination": "/pattern10.html"
+    },
+    {
+      "source": "/landing-zone",
+      "destination": "/landing-zone.html"
+    },
+    {
+      "source": "/azure-backup",
+      "destination": "/azure-backup.html"
+    },
+    {
+      "source": "/backup-explainer",
+      "destination": "/AzureBackup_Explainer.html"
+    },
+    {
+      "source": "/azure-backup/live",
+      "destination": "/azure-backup-demo-live.html"
+    },
+    {
+      "source": "/backup-pattern-a-demo",
+      "destination": "/pattern-a-demo.html"
+    },
+    {
+      "source": "/backup-pattern-a-architecture",
+      "destination": "/pattern-a-architecture.html"
+    },
+    {
+      "source": "/backup-pattern-b-demo",
+      "destination": "/pattern-b-demo.html"
+    },
+    {
+      "source": "/backup-pattern-b-architecture",
+      "destination": "/pattern-b-architecture.html"
+    },
+    {
+      "source": "/backup-pattern-c-demo",
+      "destination": "/pattern-c-demo.html"
+    },
+    {
+      "source": "/backup-pattern-c-architecture",
+      "destination": "/pattern-c-architecture.html"
+    },
+    {
+      "source": "/backup-pattern-d-demo",
+      "destination": "/pattern-d-demo.html"
+    },
+    {
+      "source": "/backup-pattern-d-architecture",
+      "destination": "/pattern-d-architecture.html"
+    },
+    {
+      "source": "/sdd",
+      "destination": "/sdd.html"
+    },
+    {
+      "source": "/education",
+      "destination": "/csi-education.html"
+    },
+    {
+      "source": "/modules",
+      "destination": "/modules.html"
+    },
+    {
+      "source": "/module-specs",
+      "destination": "/module-spec-guide.html"
+    },
+    {
+      "source": "/quiz",
+      "destination": "/quiz.html"
+    },
+    {
+      "source": "/monitoring",
+      "destination": "/monitoring.html"
+    },
+    {
+      "source": "/help",
+      "destination": "/help.html"
+    },
+    {
+      "source": "/top3",
+      "destination": "/top3.html"
+    },
+    {
+      "source": "/temporal",
+      "destination": "/Temporal_pattern_June_2026.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    }
   ],
   "headers": [
     {
       "source": "/:path(.*\\.html)",
       "headers": [
-        { "key": "Content-Type", "value": "text/html; charset=utf-8" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "X-XSS-Protection", "value": "1; mode=block" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), payment=()" },
-        { "key": "Strict-Transport-Security", "value": "max-age=31536000; includeSubDomains" },
-        { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: https:; svg-src 'self' data:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" }
+        {
+          "key": "Content-Type",
+          "value": "text/html; charset=utf-8"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: https:; svg-src 'self' data:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
+        }
       ]
     },
-      {
-        "source": "/:path(.*\\.md)",
-        "headers": [
-          { "key": "Content-Type", "value": "text/markdown; charset=utf-8" },
-          { "key": "X-Content-Type-Options", "value": "nosniff" },
-          { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-          { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
-        ]
-      },
-      {
-        "source": "/:path(.*\\.kql)",
-        "headers": [
-          { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
-          { "key": "X-Content-Type-Options", "value": "nosniff" },
-          { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-          { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
-        ]
-      },
+    {
+      "source": "/:path(.*\\.md)",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/:path(.*\\.kql)",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "X-XSS-Protection", "value": "1; mode=block" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), payment=()" },
-        { "key": "Strict-Transport-Security", "value": "max-age=31536000; includeSubDomains" },
-        { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: https:; svg-src 'self' data:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: https:; svg-src 'self' data:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
+        }
       ]
     },
     {
       "source": "/backup-explainer",
       "headers": [
-        { "key": "Content-Type", "value": "text/html; charset=utf-8" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Content-Security-Policy", "value": "default-src 'self' blob: data:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://unpkg.com; style-src 'self' 'unsafe-inline' blob: https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: blob: https://fonts.gstatic.com; connect-src 'self' blob: data: https://unpkg.com; frame-src 'self' blob: data:; worker-src 'self' blob:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'" }
+        {
+          "key": "Content-Type",
+          "value": "text/html; charset=utf-8"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self' blob: data:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://unpkg.com; style-src 'self' 'unsafe-inline' blob: https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: blob: https://fonts.gstatic.com; connect-src 'self' blob: data: https://unpkg.com; frame-src 'self' blob: data:; worker-src 'self' blob:; media-src 'self' blob: data:; object-src 'none'; base-uri 'self'"
+        }
       ]
     }
   ]
 }
-

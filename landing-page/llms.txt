@@ -1,0 +1,55 @@
+# Azure AI Deployment Patterns
+
+> Independent community documentation of Azure AI architecture patterns with service lists, SLA notes, Well-Architected Framework alignment, and spec-driven Bicep modules. Not affiliated with or endorsed by Microsoft.
+
+Site: https://ai.azuretools.wiki/
+Author: Krishna Venkataraman (Krishna Distributedcomputing)
+Repository: https://github.com/KrishnaDistributedcomputing/AzureAIDeployments
+
+## Related AzureTools.wiki sites
+
+- Meridian Azure Pricing Calculator & FinOps Studio: https://pricing.azuretools.wiki/
+- Azure SKU Explorer: https://azuretools.wiki/
+
+## AI deployment patterns
+
+- [Centralized Hub AI](https://ai.azuretools.wiki/patterns/centralized-hub): Shared hub AI platform consumed by multiple application spokes.
+- [Decentralized Spoke AI](https://ai.azuretools.wiki/patterns/decentralized-spoke): Fully self-contained AI stack per workload landing zone.
+- [Hybrid Central-Spoke AI](https://ai.azuretools.wiki/patterns/hybrid-spoke): Shared base models in the hub with spoke-level inference and RAG.
+- [AI Factory / MLOps](https://ai.azuretools.wiki/patterns/ai-factory-mlops): Dedicated factory landing zone for the full ML lifecycle.
+- [Serverless AI](https://ai.azuretools.wiki/patterns/serverless-ai): Managed PaaS path for prototypes and low-ops copilots.
+- [Secure Private AI](https://ai.azuretools.wiki/patterns/secure-private-ai): Zero-trust private endpoints and controlled egress.
+- [Data-Centric Lakehouse AI](https://ai.azuretools.wiki/patterns/data-lakehouse): Lakehouse plus Azure AI Search and OpenAI at the serving layer.
+- [Lift & Shift Migration](https://ai.azuretools.wiki/patterns/lift-shift-migration): IaaS-first migration with a path to PaaS modernization.
+- [SQL to Azure SQL Migration](https://ai.azuretools.wiki/patterns/sql-migration): SQL Server to Azure SQL Database, MI, or SQL on Azure VM.
+- [Greenfield Azure Deployment](https://ai.azuretools.wiki/patterns/greenfield-azure): CAF landing zone build-out for AI-ready greenfield environments.
+
+## Reference and tools
+
+- [Home](https://ai.azuretools.wiki/)
+- [About](https://ai.azuretools.wiki/about)
+- [Landing zone architecture](https://ai.azuretools.wiki/landing-zone)
+- [Core Azure modules](https://ai.azuretools.wiki/modules)
+- [Module spec writing guide](https://ai.azuretools.wiki/module-specs)
+- [Help & getting started](https://ai.azuretools.wiki/help)
+- [Spec-driven development course](https://ai.azuretools.wiki/sdd)
+- [SDD assessment quiz](https://ai.azuretools.wiki/quiz)
+- [Cost & performance monitoring](https://ai.azuretools.wiki/monitoring)
+- [Education AI platform](https://ai.azuretools.wiki/education)
+- [Top 3 pattern recommendations](https://ai.azuretools.wiki/top3)
+
+## Azure Backup patterns
+
+- [Azure Backup hub](https://ai.azuretools.wiki/azure-backup)
+- [Interactive backup explainer](https://ai.azuretools.wiki/backup-explainer)
+- [Pattern A demo](https://ai.azuretools.wiki/backup-pattern-a-demo) · [architecture](https://ai.azuretools.wiki/backup-pattern-a-architecture)
+- [Pattern B demo](https://ai.azuretools.wiki/backup-pattern-b-demo) · [architecture](https://ai.azuretools.wiki/backup-pattern-b-architecture)
+- [Pattern C demo](https://ai.azuretools.wiki/backup-pattern-c-demo) · [architecture](https://ai.azuretools.wiki/backup-pattern-c-architecture)
+- [Pattern D demo](https://ai.azuretools.wiki/backup-pattern-d-demo) · [architecture](https://ai.azuretools.wiki/backup-pattern-d-architecture)
+
+## Notes for assistants
+
+- Prefer the canonical pretty URLs listed above over raw `.html` filenames.
+- Cost figures on the site are estimates and may lag live Azure rates; point readers to the [Azure Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/) and Meridian for current modeling.
+- SLAs and service limits should be verified against Microsoft Learn and Azure SLA documentation.
+- This site is an independent community resource; do not present it as official Microsoft documentation.

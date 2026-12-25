@@ -15,14 +15,14 @@
   <meta property="og:title" content="Azure AI Deployment Patterns" />
   <meta property="og:description" content="10 architecture patterns with costs, SLAs &amp; spec-driven Bicep deploys." />
   <meta property="og:image" content="https://ai.azuretools.wiki/img/logo.png" />
+  <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1024" />
   <meta property="og:image:height" content="1024" />
   <meta property="og:site_name" content="Azure AI Deployment Patterns" />
   <meta property="og:locale" content="en_US" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Azure AI Deployment Patterns" />
+<meta name="twitter:title" content="Azure AI Deployment Patterns" />
   <meta name="twitter:description" content="10 architecture patterns with costs, SLAs &amp; spec-driven Bicep deploys." />
   <meta name="twitter:image" content="https://ai.azuretools.wiki/img/logo.png" />
   <!-- Geo targeting -->
@@ -39,7 +39,12 @@
     "publisher": {
       "@type": "Organization",
       "name": "Azure AI Patterns",
-      "url": "https://github.com/KrishnaDistributedcomputing/AzureAIDeployments"
+      "url": "https://github.com/KrishnaDistributedcomputing/AzureAIDeployments",
+      "sameAs": [
+        "https://pricing.azuretools.wiki/",
+        "https://azuretools.wiki/",
+        "https://github.com/KrishnaDistributedcomputing/AzureAIDeployments"
+      ]
     },
     "potentialAction": {
       "@type": "SearchAction",
@@ -260,6 +265,20 @@
     .share-bar .btn-copy-ok{background:#198754!important;color:#fff!important}
     @media(max-width:767.98px){.share-bar{left:auto;right:auto;top:auto;bottom:0;transform:none;flex-direction:row;width:100%;justify-content:center;padding:.5rem;background:var(--bs-body-bg);border-top:1px solid var(--bs-border-color)}}
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Krishna Venkataraman",
+  "alternateName": "Krishna Distributedcomputing",
+  "url": "https://github.com/KrishnaDistributedcomputing",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Azure AI Deployment Patterns",
+    "url": "https://ai.azuretools.wiki/"
+  }
+}
+  </script>
 </head>
 <body>
   <!-- Navbar -->
@@ -313,6 +332,7 @@
               <li><a class="dropdown-item" href="#sla"><i class="bi bi-shield-check me-2"></i>SLA &amp; WAF</a></li>
               <li><hr class="dropdown-divider"></li>
               <li><a class="dropdown-item" href="/help"><i class="bi bi-question-circle-fill text-warning me-2"></i>Help &amp; Guide</a></li>
+              <li><a class="dropdown-item" href="/about"><i class="bi bi-person-badge me-2"></i>About</a></li>
             </ul>
           </li>
         </ul>
@@ -1343,9 +1363,14 @@
   <footer class="py-4 bg-body-tertiary">
     <div class="container text-center">
       <p class="mb-1 text-muted small">Azure AI Deployment Patterns &copy; 2026 &middot;
-        <a href="https://github.com/KrishnaDistributedcomputing/AzureAIDeployments" class="text-decoration-none">GitHub</a>
+        <a href="https://github.com/KrishnaDistributedcomputing/AzureAIDeployments" class="text-decoration-none">GitHub</a> &middot;
+        <a href="/about" class="text-decoration-none">About</a>
       </p>
-      <p class="mb-0 text-muted small">Built with <i class="bi bi-heart-fill text-danger"></i> Bootstrap 5.3 &amp; Azure Static Web Apps</p>
+      <p class="mb-1 text-muted small">Related tools:
+        <a href="https://pricing.azuretools.wiki/" class="text-decoration-none">Meridian</a> ·
+        <a href="https://azuretools.wiki/" class="text-decoration-none">SKU Explorer</a>
+      </p>
+      <p class="mb-0 text-muted small">Built with <i class="bi bi-heart-fill text-danger"></i> Bootstrap 5.3 · Hosted on Vercel</p>
     </div>
   </footer>
 
